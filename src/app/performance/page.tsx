@@ -12,6 +12,7 @@ import { performanceProjects as mockProjects } from '../../mocks/performance'
 import fallback1 from '../../assets/중국발전소테스트.jpg'
 import fallback2 from '../../assets/몽골.jpg'
 import fallback3 from '../../assets/팔라위현장짤.jpg'
+import heroBg from '../../assets/몽골국립과학기술대학미팅짤2.jpg'
 
 const FALLBACK_IMAGES = [fallback1, fallback2, fallback3]
 
@@ -82,7 +83,7 @@ export default function PerformancePage() {
       <section className="relative content-below-nav-bc pt-8 sm:pt-20 pb-6 sm:pb-16 overflow-hidden border-b border-gray-100">
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-90"
-          style={{ backgroundImage: "url('/media_bg.jpg')" }}
+          style={{ backgroundImage: `url("${heroBg.src}")` }}
           aria-hidden
         />
         <div className="absolute inset-0 bg-gradient-to-b from-white/45 via-white/55 to-white" aria-hidden />
